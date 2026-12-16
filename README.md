@@ -95,3 +95,7 @@ resources/js/
 
 Linhas: Grande Recife Consórcio de Transporte. Mapa: [OpenFreeMap](https://openfreemap.org),
 © [OpenStreetMap](https://www.openstreetmap.org/copyright). Busca: Photon (Komoot). Caminho a pé: OSRM do FOSSGIS.
+
+## License
+
+[MIT](LICENSE)
